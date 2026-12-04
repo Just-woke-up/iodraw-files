@@ -32,7 +32,7 @@
           <mxGeometry y="26" width="14" height="8" as="geometry" />
         </mxCell>
         <mxCell id="tx-base-symbols-dots" value="⋮" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=0.9;fontFamily=Times New Roman;fontSize=12;align=center;verticalAlign=middle;shadow=0;glass=0;spacing=0;arcSize=12;absoluteArcSize=1;text;strokeColor=none;fillColor=none;fontSize=13;" parent="tx-base-symbols" vertex="1">
-          <mxGeometry y="16" width="14" height="10" as="geometry" />
+          <mxGeometry y="16" width="14" height="12" as="geometry" />
         </mxCell>
         <mxCell id="tx-enh-symbols" value="" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=0.9;fontFamily=Times New Roman;fontSize=12;align=center;verticalAlign=middle;shadow=0;glass=0;spacing=0;arcSize=12;absoluteArcSize=1;group;strokeColor=none;fillColor=none;connectable=1;" parent="1" vertex="1">
           <mxGeometry x="488" y="100" width="14" height="34" as="geometry" />
@@ -196,7 +196,7 @@
           <mxGeometry x="256.5" y="91.5" width="3" height="3" as="geometry" />
         </mxCell>
         <mxCell id="2RjVOD72rQ-oY2usL4B2-6" value="" style="shape=waypoint;sketch=0;fillStyle=solid;size=6;pointerEvents=1;points=[];fillColor=none;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;" vertex="1" parent="1">
-          <mxGeometry x="502" y="58" width="20" height="20" as="geometry" />
+          <mxGeometry x="502" y="66" width="20" height="20" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
