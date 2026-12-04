@@ -34,7 +34,7 @@
         <mxCell id="2RjVOD72rQ-oY2usL4B2-9" value="&lt;strong&gt;⋮&lt;/strong&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=1;points=[];autosize=1;strokeColor=none;fillColor=none;movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1" parent="tx-enh-symbols">
           <mxGeometry x="-4.5" y="7" width="23" height="25" as="geometry" />
         </mxCell>
-        <mxCell id="GtEM1YETtwSGCjxa1stI-41" value="CONCATENATE" style="rounded=1;whiteSpace=wrap;html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=0.9;fontFamily=Times New Roman;fontSize=12;align=center;verticalAlign=middle;shadow=0;glass=0;spacing=0;arcSize=12;absoluteArcSize=1;horizontal=0;" parent="1" vertex="1">
+        <mxCell id="GtEM1YETtwSGCjxa1stI-41" value="Concatenate" style="rounded=1;whiteSpace=wrap;html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=0.9;fontFamily=Times New Roman;fontSize=12;align=center;verticalAlign=middle;shadow=0;glass=0;spacing=0;arcSize=12;absoluteArcSize=1;horizontal=0;" parent="1" vertex="1">
           <mxGeometry x="565" y="45" width="20" height="96" as="geometry" />
         </mxCell>
         <mxCell id="GtEM1YETtwSGCjxa1stI-40" value="Power Normal" style="rounded=1;whiteSpace=wrap;html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=0.9;fontFamily=Times New Roman;fontSize=12;align=center;verticalAlign=middle;shadow=0;glass=0;spacing=0;arcSize=12;absoluteArcSize=1;horizontal=0;" parent="1" vertex="1">
