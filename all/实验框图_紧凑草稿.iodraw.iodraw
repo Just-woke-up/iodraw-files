@@ -43,9 +43,6 @@
         <mxCell id="GtEM1YETtwSGCjxa1stI-38" value="" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=0.9;fontFamily=Times New Roman;fontSize=12;align=center;verticalAlign=middle;shadow=0;glass=0;spacing=0;arcSize=12;absoluteArcSize=1;" parent="tx-enh-symbols" vertex="1">
           <mxGeometry y="26" width="14" height="8" as="geometry" />
         </mxCell>
-        <mxCell id="tx-enh-symbols-dots" value="⋮" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=0.9;fontFamily=Times New Roman;fontSize=12;align=center;verticalAlign=middle;shadow=0;glass=0;spacing=0;arcSize=12;absoluteArcSize=1;text;strokeColor=none;fillColor=none;fontSize=13;" parent="tx-enh-symbols" vertex="1">
-          <mxGeometry y="16" width="14" height="10" as="geometry" />
-        </mxCell>
         <mxCell id="GtEM1YETtwSGCjxa1stI-41" value="CONCATENATE" style="rounded=1;whiteSpace=wrap;html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=0.9;fontFamily=Times New Roman;fontSize=12;align=center;verticalAlign=middle;shadow=0;glass=0;spacing=0;arcSize=12;absoluteArcSize=1;horizontal=0;" parent="1" vertex="1">
           <mxGeometry x="565" y="45" width="20" height="96" as="geometry" />
         </mxCell>
@@ -191,6 +188,9 @@
         </mxCell>
         <mxCell id="tx-fork" value="" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=0.9;fontFamily=Times New Roman;fontSize=12;align=center;verticalAlign=middle;shadow=0;glass=0;spacing=0;arcSize=12;absoluteArcSize=1;ellipse;fillColor=#000000;strokeColor=#000000;strokeWidth=0;" parent="1" vertex="1">
           <mxGeometry x="256.5" y="91.5" width="3" height="3" as="geometry" />
+        </mxCell>
+        <mxCell id="tx-enh-symbols-dots" value="⋮" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=0.9;fontFamily=Times New Roman;fontSize=12;align=center;verticalAlign=middle;shadow=0;glass=0;spacing=0;arcSize=12;absoluteArcSize=1;text;strokeColor=none;fillColor=none;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="459" y="139" width="14" height="10" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
