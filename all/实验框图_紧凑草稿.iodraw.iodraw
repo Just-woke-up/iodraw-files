@@ -40,6 +40,9 @@
         <mxCell id="GtEM1YETtwSGCjxa1stI-37" value="" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=0.9;fontFamily=Times New Roman;fontSize=12;align=center;verticalAlign=middle;shadow=0;glass=0;spacing=0;arcSize=12;absoluteArcSize=1;" parent="tx-enh-symbols" vertex="1">
           <mxGeometry width="14" height="8" as="geometry" />
         </mxCell>
+        <mxCell id="2RjVOD72rQ-oY2usL4B2-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="tx-enh-symbols" source="GtEM1YETtwSGCjxa1stI-39" target="tx-enh-symbols-dots">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="GtEM1YETtwSGCjxa1stI-39" value="" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=0.9;fontFamily=Times New Roman;fontSize=12;align=center;verticalAlign=middle;shadow=0;glass=0;spacing=0;arcSize=12;absoluteArcSize=1;" parent="tx-enh-symbols" vertex="1">
           <mxGeometry y="8" width="14" height="8" as="geometry" />
         </mxCell>
@@ -194,12 +197,6 @@
         </mxCell>
         <mxCell id="tx-fork" value="" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=0.9;fontFamily=Times New Roman;fontSize=12;align=center;verticalAlign=middle;shadow=0;glass=0;spacing=0;arcSize=12;absoluteArcSize=1;ellipse;fillColor=#000000;strokeColor=#000000;strokeWidth=0;" parent="1" vertex="1">
           <mxGeometry x="256.5" y="91.5" width="3" height="3" as="geometry" />
-        </mxCell>
-        <mxCell id="2RjVOD72rQ-oY2usL4B2-4" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="417" y="217" as="sourcePoint" />
-            <mxPoint x="467" y="167" as="targetPoint" />
-          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
