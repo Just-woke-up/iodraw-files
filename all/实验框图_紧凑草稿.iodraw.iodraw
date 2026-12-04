@@ -28,7 +28,7 @@
         <mxCell id="GtEM1YETtwSGCjxa1stI-35" value="" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=0.9;fontFamily=Times New Roman;fontSize=12;align=center;verticalAlign=middle;shadow=0;glass=0;spacing=0;arcSize=12;absoluteArcSize=1;" parent="tx-base-symbols" vertex="1">
           <mxGeometry y="8" width="14" height="8" as="geometry" />
         </mxCell>
-        <mxCell id="GtEM1YETtwSGCjxa1stI-36" value="" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=0.9;fontFamily=Times New Roman;fontSize=12;align=center;verticalAlign=middle;shadow=0;glass=0;spacing=0;arcSize=12;absoluteArcSize=1;" parent="tx-base-symbols" vertex="1">
+        <mxCell id="GtEM1YETtwSGCjxa1stI-36" value="" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=0.9;fontFamily=Times New Roman;fontSize=12;align=left;verticalAlign=middle;shadow=0;glass=0;spacing=0;arcSize=12;absoluteArcSize=1;" parent="tx-base-symbols" vertex="1">
           <mxGeometry y="26" width="14" height="8" as="geometry" />
         </mxCell>
         <mxCell id="tx-base-symbols-dots" value="⋮" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=0.9;fontFamily=Times New Roman;fontSize=12;align=center;verticalAlign=middle;shadow=0;glass=0;spacing=0;arcSize=12;absoluteArcSize=1;text;strokeColor=none;fillColor=none;fontSize=13;" parent="tx-base-symbols" vertex="1">
