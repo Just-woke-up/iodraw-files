@@ -152,15 +152,6 @@
         <mxCell id="image-to-shared-body" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=0;html=0;strokeColor=#000000;strokeWidth=0.9;startArrow=none;endArrow=block;endFill=1;endSize=5;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.22093023255813954;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="GtEM1YETtwSGCjxa1stI-59" target="GtEM1YETtwSGCjxa1stI-67" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="residual-to-shared-body" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=0;html=0;strokeColor=#000000;strokeWidth=0.9;startArrow=none;endArrow=block;endFill=1;endSize=5;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.7790697674418605;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="GtEM1YETtwSGCjxa1stI-60" target="GtEM1YETtwSGCjxa1stI-67" edge="1">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="258" y="261" />
-              <mxPoint x="258" y="259" />
-              <mxPoint x="239" y="259" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
         <mxCell id="shared-body-to-image-head" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=0;html=0;strokeColor=#000000;strokeWidth=0.9;startArrow=none;endArrow=block;endFill=1;endSize=5;exitX=0;exitY=0.22093023255813954;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="GtEM1YETtwSGCjxa1stI-67" target="GtEM1YETtwSGCjxa1stI-71" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
