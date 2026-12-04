@@ -37,10 +37,8 @@
         <mxCell id="GtEM1YETtwSGCjxa1stI-39" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="395" y="252" width="27" height="26" as="geometry" />
         </mxCell>
-        <mxCell id="GtEM1YETtwSGCjxa1stI-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="GtEM1YETtwSGCjxa1stI-40">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="590.5789602179277" y="200.21052631578948" as="targetPoint" />
-          </mxGeometry>
+        <mxCell id="GtEM1YETtwSGCjxa1stI-69" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="GtEM1YETtwSGCjxa1stI-40" target="GtEM1YETtwSGCjxa1stI-42">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="GtEM1YETtwSGCjxa1stI-40" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="562" y="92.5" width="21" height="214.5" as="geometry" />
