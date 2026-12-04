@@ -11,7 +11,7 @@
           <mxGeometry x="227" y="94.5" width="93" height="66.5" as="geometry" />
         </mxCell>
         <mxCell id="GtEM1YETtwSGCjxa1stI-29" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="224" y="247" width="107" height="55" as="geometry" />
+          <mxGeometry x="231" y="237" width="85" height="66" as="geometry" />
         </mxCell>
         <mxCell id="GtEM1YETtwSGCjxa1stI-31" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="141.5" y="94.5" width="28" height="77" as="geometry" />
@@ -69,7 +69,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="GtEM1YETtwSGCjxa1stI-48" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="181" y="396" width="120" height="60" as="geometry" />
+          <mxGeometry x="287" y="473.5" width="30" height="118" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
