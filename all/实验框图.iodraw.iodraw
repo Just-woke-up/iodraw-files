@@ -45,7 +45,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="GtEM1YETtwSGCjxa1stI-40" value="Power Normal" style="rounded=1;whiteSpace=wrap;html=1;textDirection=vertical-lr;rotation=-180;" vertex="1" parent="1">
-          <mxGeometry x="562" y="92.5" width="21" height="214.5" as="geometry" />
+          <mxGeometry x="552" y="92.5" width="31" height="214.5" as="geometry" />
         </mxCell>
         <mxCell id="GtEM1YETtwSGCjxa1stI-41" value="CONCATENATE" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=middle;textDirection=vertical-lr;rotation=-180;" vertex="1" parent="1">
           <mxGeometry x="489" y="92.5" width="31" height="214.5" as="geometry" />
