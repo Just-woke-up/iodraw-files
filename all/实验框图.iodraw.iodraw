@@ -12,11 +12,6 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="GtEM1YETtwSGCjxa1stI-77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="GtEM1YETtwSGCjxa1stI-25">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="57.05263157894751" y="219.57894094366782" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="GtEM1YETtwSGCjxa1stI-25" value="" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;" vertex="1" parent="1">
           <mxGeometry x="17" y="173" width="80" height="39" as="geometry" />
         </mxCell>
@@ -132,7 +127,11 @@
           <mxGeometry x="-91" y="565" width="80" height="39" as="geometry" />
         </mxCell>
         <mxCell id="GtEM1YETtwSGCjxa1stI-75" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.052;entryY=0.627;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="GtEM1YETtwSGCjxa1stI-31" target="GtEM1YETtwSGCjxa1stI-28">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="232" y="133" />
+            </Array>
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
