@@ -259,7 +259,7 @@
           <mxGeometry x="1585" y="31" width="28" height="170" as="geometry" />
         </mxCell>
         <mxCell id="GtEM1YETtwSGCjxa1stI-42" value="AWGN Channel" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=17;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;" parent="1" vertex="1">
-          <mxGeometry x="1745" y="205" width="130" height="40" as="geometry" />
+          <mxGeometry x="1631" y="205" width="130" height="40" as="geometry" />
         </mxCell>
         <mxCell id="base-to-concat" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=0;html=0;strokeColor=#000000;strokeWidth=1.1;startArrow=none;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.2647058823529412;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="2RjVOD72rQ-oY2usL4B2-10" target="GtEM1YETtwSGCjxa1stI-41" edge="1">
           <mxGeometry relative="1" as="geometry" />
@@ -394,7 +394,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="rx-fork" value="" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;ellipse;strokeColor=none;fillColor=#000000;" parent="1" vertex="1">
-          <mxGeometry x="1808" y="263" width="4" height="4" as="geometry" />
+          <mxGeometry x="1694" y="263" width="4" height="4" as="geometry" />
         </mxCell>
         <mxCell id="separate-base" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=0;html=0;strokeColor=#000000;strokeWidth=1.1;startArrow=none;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.21363636363636362;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="2RjVOD72rQ-oY2usL4B2-38" target="2RjVOD72rQ-oY2usL4B2-15" edge="1">
           <mxGeometry relative="1" as="geometry" />
