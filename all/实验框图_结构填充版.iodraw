@@ -536,9 +536,6 @@
         <mxCell id="decoder-port-note" value="Image call → image head     |     Auxiliary residual call → residual head" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=0;absoluteArcSize=1;arcSize=8;strokeColor=none;fillColor=none;" parent="GtEM1YETtwSGCjxa1stI-67" vertex="1">
           <mxGeometry x="15" y="249" width="670" height="21" as="geometry" />
         </mxCell>
-        <mxCell id="wFOG0v_e5s-A48EgjPth-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="GtEM1YETtwSGCjxa1stI-67" source="decoder-port-note" target="decoder-port-note">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="image-query-to-D" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=0;html=0;strokeColor=#000000;strokeWidth=1.1;startArrow=none;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.19642857142857142;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="query-rx-image" target="GtEM1YETtwSGCjxa1stI-67" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
@@ -606,7 +603,7 @@
           <mxGeometry x="20" y="533" width="210" height="23" as="geometry" />
         </mxCell>
         <mxCell id="figure-legend" value="Dashed named slots: module locations reserved for later detail.   Swin depths: encoder [2,2,6,2], decoder [2,6,2,2]." style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=15;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=0;absoluteArcSize=1;arcSize=8;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="25" y="583" width="1850" height="25" as="geometry" />
+          <mxGeometry x="25" y="583" width="1769" height="25" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
