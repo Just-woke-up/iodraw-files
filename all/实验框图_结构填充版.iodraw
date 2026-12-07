@@ -1,6 +1,6 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0" version="24.7.17">
   <diagram name="结构填充与模块预留" id="mw0xa2roUUYP6j7jZBuP">
-    <mxGraphModel dx="1972" dy="860" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
+    <mxGraphModel dx="1349" dy="588" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -603,7 +603,7 @@
           <mxGeometry x="20" y="533" width="210" height="23" as="geometry" />
         </mxCell>
         <mxCell id="figure-legend" value="Dashed named slots: module locations reserved for later detail.   Swin depths: encoder [2,2,6,2], decoder [2,6,2,2]." style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=15;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=0;absoluteArcSize=1;arcSize=8;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="25" y="583" width="1769" height="25" as="geometry" />
+          <mxGeometry x="25" y="583" width="1850" height="25" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
