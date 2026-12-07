@@ -273,7 +273,7 @@
         <mxCell id="GtEM1YETtwSGCjxa1stI-69" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=0;html=0;strokeColor=#000000;strokeWidth=1.1;startArrow=none;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="GtEM1YETtwSGCjxa1stI-40" target="GtEM1YETtwSGCjxa1stI-42" edge="1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1810" y="115" />
+              <mxPoint x="1696" y="115" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -412,7 +412,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="full-view-label" value="Full view: y = [y_b, y_e]" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=0;absoluteArcSize=1;arcSize=8;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="1440" y="239" width="300" height="23" as="geometry" />
+          <mxGeometry x="1347" y="234" width="300" height="23" as="geometry" />
         </mxCell>
         <mxCell id="base-view-label" value="Base view: [y_b, 0]" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=0;absoluteArcSize=1;arcSize=8;strokeColor=none;fillColor=none;" parent="1" vertex="1">
           <mxGeometry x="1347" y="388" width="150" height="21" as="geometry" />
