@@ -1,5 +1,5 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0" version="24.7.17">
-  <diagram name="7" id="mw0xa2roUUYP6j7jZBuP">
+  <diagram name="8" id="mw0xa2roUUYP6j7jZBuP">
     <mxGraphModel dx="2109" dy="593" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
       <root>
         <mxCell id="0" />
@@ -17,10 +17,10 @@
           <mxGeometry x="348" y="41" width="28" height="108" as="geometry" />
         </mxCell>
         <mxCell id="encoder-s1" value="" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;strokeColor=none;fillColor=none;group;connectable=1;" parent="GtEM1YETtwSGCjxa1stI-25" vertex="1">
-          <mxGeometry x="76" y="79" width="76" height="32" as="geometry" />
+          <mxGeometry x="99" y="44" width="30" height="102" as="geometry" />
         </mxCell>
-        <mxCell id="encoder-s1-block" value="Swin Block" style="html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=1;fontSize=14;whiteSpace=nowrap;" parent="encoder-s1" vertex="1">
-          <mxGeometry width="76" height="32" as="geometry" />
+        <mxCell id="encoder-s1-block" value="Swin Block" style="html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;whiteSpace=nowrap;fontSize=14;" parent="encoder-s1" vertex="1">
+          <mxGeometry width="30" height="102" as="geometry" />
         </mxCell>
         <mxCell id="encoder-repeat-stage" value="" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;" parent="GtEM1YETtwSGCjxa1stI-25" vertex="1">
           <mxGeometry x="174" y="20" width="148" height="150" as="geometry" />
@@ -28,8 +28,8 @@
         <mxCell id="encoder-merge3" value="Patch Merging" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;" parent="encoder-repeat-stage" vertex="1">
           <mxGeometry x="12" y="24" width="30" height="102" as="geometry" />
         </mxCell>
-        <mxCell id="encoder-s4-block" value="Swin Block" style="html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=1;fontSize=14;whiteSpace=nowrap;" parent="encoder-repeat-stage" vertex="1">
-          <mxGeometry x="60" y="59" width="76" height="32" as="geometry" />
+        <mxCell id="encoder-s4-block" value="Swin Block" style="html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;whiteSpace=nowrap;fontSize=14;" parent="encoder-repeat-stage" vertex="1">
+          <mxGeometry x="83" y="24" width="30" height="102" as="geometry" />
         </mxCell>
         <mxCell id="encoder-repeat-pair" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=0;html=0;strokeColor=#000000;strokeWidth=1.1;startArrow=none;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="encoder-repeat-stage" source="encoder-merge3" target="encoder-s4-block" edge="1">
           <mxGeometry relative="1" as="geometry" />
@@ -327,14 +327,14 @@
         <mxCell id="GtEM1YETtwSGCjxa1stI-67" value="" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;dashed=1;dashPattern=6 4;" parent="whole-figure" vertex="1">
           <mxGeometry x="240" y="328" width="400" height="190" as="geometry" />
         </mxCell>
-        <mxCell id="decoder-hint" value="HINT ×2" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;dashPattern=6 4;dashed=0;" parent="GtEM1YETtwSGCjxa1stI-67" vertex="1">
-          <mxGeometry x="204" y="50" width="80" height="90" as="geometry" />
+        <mxCell id="decoder-hint" value="HINT ×2" style="html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;dashPattern=6 4;dashed=0;horizontal=0;whiteSpace=nowrap;fontSize=14;" parent="GtEM1YETtwSGCjxa1stI-67" vertex="1">
+          <mxGeometry x="229" y="44" width="30" height="102" as="geometry" />
         </mxCell>
         <mxCell id="decoder-s1" value="" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;strokeColor=none;fillColor=none;group;connectable=1;" parent="GtEM1YETtwSGCjxa1stI-67" vertex="1">
-          <mxGeometry x="300" y="79" width="76" height="32" as="geometry" />
+          <mxGeometry x="323" y="44" width="30" height="102" as="geometry" />
         </mxCell>
-        <mxCell id="decoder-s1-block" value="Swin Block" style="html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=1;fontSize=14;whiteSpace=nowrap;" parent="decoder-s1" vertex="1">
-          <mxGeometry width="76" height="32" as="geometry" />
+        <mxCell id="decoder-s1-block" value="Swin Block" style="html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;whiteSpace=nowrap;fontSize=14;" parent="decoder-s1" vertex="1">
+          <mxGeometry width="30" height="102" as="geometry" />
         </mxCell>
         <mxCell id="decoder-repeat-stage" value="" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;" parent="GtEM1YETtwSGCjxa1stI-67" vertex="1">
           <mxGeometry x="30" y="20" width="148" height="150" as="geometry" />
@@ -342,8 +342,8 @@
         <mxCell id="decoder-expand1" value="Patch Expanding" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;" parent="decoder-repeat-stage" vertex="1">
           <mxGeometry x="106" y="24" width="30" height="102" as="geometry" />
         </mxCell>
-        <mxCell id="decoder-s4-block" value="Swin Block" style="html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=1;fontSize=14;whiteSpace=nowrap;" parent="decoder-repeat-stage" vertex="1">
-          <mxGeometry x="12" y="59" width="76" height="32" as="geometry" />
+        <mxCell id="decoder-s4-block" value="Swin Block" style="html=0;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;whiteSpace=nowrap;fontSize=14;" parent="decoder-repeat-stage" vertex="1">
+          <mxGeometry x="35" y="24" width="30" height="102" as="geometry" />
         </mxCell>
         <mxCell id="decoder-repeat-pair" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=0;html=0;strokeColor=#000000;strokeWidth=1.1;startArrow=none;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="decoder-repeat-stage" source="decoder-expand1" target="decoder-s4-block" edge="1">
           <mxGeometry relative="1" as="geometry" />
