@@ -19,7 +19,7 @@
         <mxCell id="branch-bg-rx-enh" value="" style="html=0;rounded=1;absoluteArcSize=1;arcSize=8;strokeColor=none;fillColor=#DBEEF3;connectable=0;pointerEvents=0;shadow=0;glass=0;" parent="whole-figure" vertex="1">
           <mxGeometry x="570" y="426" width="410" height="64" as="geometry" />
         </mxCell>
-        <mxCell id="GtEM1YETtwSGCjxa1stI-25" value="" style="html=0;whiteSpace=wrap;strokeColor=#d6b656;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;dashed=1;dashPattern=6 4;fillColor=#fff2cc;" parent="whole-figure" vertex="1">
+        <mxCell id="GtEM1YETtwSGCjxa1stI-25" value="" style="html=0;whiteSpace=wrap;strokeColor=#9673a6;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;dashed=1;dashPattern=6 4;fillColor=#e1d5e7;" parent="whole-figure" vertex="1">
           <mxGeometry x="240" y="33" width="300" height="170" as="geometry" />
         </mxCell>
         <mxCell id="encoder-embed" value="Patch Embedding" style="html=0;whiteSpace=wrap;strokeColor=#d79b00;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#ffe6cc;" parent="GtEM1YETtwSGCjxa1stI-25" vertex="1">
