@@ -37,7 +37,7 @@
         <mxCell id="encoder-repeat-stage" value="" style="html=0;whiteSpace=wrap;strokeColor=#000000;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;fillColor=none;" parent="GtEM1YETtwSGCjxa1stI-25" vertex="1">
           <mxGeometry x="130" y="12" width="104" height="146" as="geometry" />
         </mxCell>
-        <mxCell id="encoder-merge3" value="Patch Merging" style="html=0;whiteSpace=wrap;strokeColor=#56517e;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#d0cee2;" parent="encoder-repeat-stage" vertex="1">
+        <mxCell id="encoder-merge3" value="Patch Merging" style="html=0;whiteSpace=wrap;strokeColor=#ae4132;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#fad9d5;" parent="encoder-repeat-stage" vertex="1">
           <mxGeometry x="12" y="22" width="30" height="102" as="geometry" />
         </mxCell>
         <mxCell id="encoder-s4-block" value="Swin Block" style="html=0;strokeColor=#d6b656;strokeWidth=1.1;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;whiteSpace=nowrap;fontSize=14;fillColor=#fff2cc;" parent="encoder-repeat-stage" vertex="1">
