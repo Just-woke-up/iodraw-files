@@ -167,7 +167,7 @@
         <mxCell id="GtEM1YETtwSGCjxa1stI-29" value="" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#596775;fontColor=#202B35;" parent="whole-figure" vertex="1">
           <mxGeometry x="785" y="123" width="60" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="jscc12-29-input-0" value="" style="html=0;rounded=0;strokeWidth=0.9;shadow=0;glass=0;fillColor=#D2DCDF;strokeColor=#596775;" parent="GtEM1YETtwSGCjxa1stI-29" vertex="1">
+        <mxCell id="jscc12-29-input-0" value="" style="html=0;rounded=0;strokeWidth=0.9;shadow=0;glass=0;fillColor=#000000;strokeColor=#596775;" parent="GtEM1YETtwSGCjxa1stI-29" vertex="1">
           <mxGeometry x="7" y="6" width="12" height="12" as="geometry" />
         </mxCell>
         <mxCell id="jscc12-29-input-1" value="" style="html=0;rounded=0;strokeWidth=0.9;shadow=0;glass=0;fillColor=#D2DCDF;strokeColor=#596775;" parent="GtEM1YETtwSGCjxa1stI-29" vertex="1">
