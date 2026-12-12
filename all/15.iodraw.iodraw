@@ -7,7 +7,7 @@
         <mxCell id="whole-figure" value="" style="group;html=0;connectable=0;recursiveResize=1;" parent="1" vertex="1">
           <mxGeometry x="-703" y="27" width="1345" height="524" as="geometry" />
         </mxCell>
-        <mxCell id="branch-bg-tx-base" value="" style="html=0;rounded=1;absoluteArcSize=1;arcSize=8;strokeColor=none;fillColor=#EBF1DF;connectable=0;pointerEvents=0;shadow=0;glass=0;" parent="whole-figure" vertex="1">
+        <mxCell id="branch-bg-tx-base" value="" style="html=0;rounded=1;absoluteArcSize=1;arcSize=8;connectable=0;pointerEvents=0;shadow=0;glass=0;" parent="whole-figure" vertex="1">
           <mxGeometry x="570" y="41" width="410" height="64" as="geometry" />
         </mxCell>
         <mxCell id="branch-bg-tx-enh" value="" style="html=0;rounded=1;absoluteArcSize=1;arcSize=8;strokeColor=none;fillColor=#DBEEF3;connectable=0;pointerEvents=0;shadow=0;glass=0;" parent="whole-figure" vertex="1">
