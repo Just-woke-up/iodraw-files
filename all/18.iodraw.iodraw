@@ -1,6 +1,6 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0" version="24.7.17">
   <diagram name="18" id="mw0xa2roUUYP6j7jZBuP">
-    <mxGraphModel dx="1872" dy="466" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
+    <mxGraphModel dx="2081" dy="559" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -14,7 +14,7 @@
           <mxGeometry x="570" y="131" width="410" height="64" as="geometry" />
         </mxCell>
         <mxCell id="branch-bg-rx-base" value="" style="html=0;rounded=1;absoluteArcSize=1;arcSize=8;connectable=0;pointerEvents=0;shadow=0;glass=0;fillColor=#EBF1DF;strokeColor=none;fontColor=#202B35;" parent="whole-figure" vertex="1">
-          <mxGeometry x="570" y="336" width="410" height="78" as="geometry" />
+          <mxGeometry x="570" y="329" width="410" height="85" as="geometry" />
         </mxCell>
         <mxCell id="branch-bg-rx-enh" value="" style="html=0;rounded=1;absoluteArcSize=1;arcSize=8;connectable=0;pointerEvents=0;shadow=0;glass=0;fillColor=#DBEEF3;strokeColor=none;fontColor=#202B35;" parent="whole-figure" vertex="1">
           <mxGeometry x="570" y="413" width="410" height="90" as="geometry" />
@@ -653,6 +653,12 @@
         </mxCell>
         <mxCell id="jscc-decoder-title" value="JSCC Decoder" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=19;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=0;absoluteArcSize=1;arcSize=8;fontStyle=1;strokeColor=none;fillColor=none;fontColor=#202B35;" parent="whole-figure" vertex="1">
           <mxGeometry x="735" y="295" width="160" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="5dVFTPrMsAE357ueDzx4-1" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D2DCDF;strokeColor=#596775;rounded=0;strokeWidth=0.9;shadow=0;glass=0;" vertex="1" parent="1">
+          <mxGeometry x="55" y="235" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="5dVFTPrMsAE357ueDzx4-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="jscc12-44-input-0" target="5dVFTPrMsAE357ueDzx4-1">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
