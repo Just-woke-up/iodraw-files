@@ -22,7 +22,7 @@
         <mxCell id="GtEM1YETtwSGCjxa1stI-25" value="" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;dashed=1;dashPattern=6 4;" parent="whole-figure" vertex="1">
           <mxGeometry x="240" y="33" width="300" height="170" as="geometry" />
         </mxCell>
-        <mxCell id="encoder-embed" value="Patch Embedding" style="html=0;whiteSpace=wrap;strokeColor=#56517e;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#d0cee2;" parent="GtEM1YETtwSGCjxa1stI-25" vertex="1">
+        <mxCell id="encoder-embed" value="Patch Embedding" style="html=0;whiteSpace=wrap;strokeColor=#ae4132;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#fad9d5;" parent="GtEM1YETtwSGCjxa1stI-25" vertex="1">
           <mxGeometry x="16" y="31" width="42" height="108" as="geometry" />
         </mxCell>
         <mxCell id="encoder-norm" value="LN" style="html=0;whiteSpace=wrap;strokeColor=#b46504;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#fad7ac;" parent="GtEM1YETtwSGCjxa1stI-25" vertex="1">
@@ -31,7 +31,7 @@
         <mxCell id="encoder-s1" value="" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;strokeColor=none;fillColor=none;group;connectable=1;" parent="GtEM1YETtwSGCjxa1stI-25" vertex="1">
           <mxGeometry x="78" y="34" width="30" height="102" as="geometry" />
         </mxCell>
-        <mxCell id="encoder-s1-block" value="Swin Block" style="html=0;strokeColor=#b46504;strokeWidth=1.1;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;whiteSpace=nowrap;fontSize=14;fillColor=#fad7ac;" parent="encoder-s1" vertex="1">
+        <mxCell id="encoder-s1-block" value="Swin Block" style="html=0;strokeColor=#56517e;strokeWidth=1.1;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;whiteSpace=nowrap;fontSize=14;fillColor=#d0cee2;" parent="encoder-s1" vertex="1">
           <mxGeometry width="30" height="102" as="geometry" />
         </mxCell>
         <mxCell id="encoder-repeat-stage" value="" style="html=0;whiteSpace=wrap;strokeColor=#000000;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;fillColor=none;" parent="GtEM1YETtwSGCjxa1stI-25" vertex="1">
