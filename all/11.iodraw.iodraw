@@ -726,6 +726,12 @@
         <mxCell id="jscc-decoder-title" value="JSCC Decoder" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=19;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=0;absoluteArcSize=1;arcSize=8;fontStyle=1;strokeColor=none;fillColor=none;" parent="whole-figure" vertex="1">
           <mxGeometry x="770" y="295" width="200" height="24" as="geometry" />
         </mxCell>
+        <mxCell id="3VfLwzVEGNiJ0vNLcC5e-1" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-26" y="441" as="sourcePoint" />
+            <mxPoint x="24" y="391" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
