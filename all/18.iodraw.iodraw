@@ -71,7 +71,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="GtEM1YETtwSGCjxa1stI-31" value="SNR&#xa;FiLM" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;fillColor=#f3eee8;strokeColor=#B79D7C;fontColor=#202B35;" parent="whole-figure" vertex="1">
+        <mxCell id="GtEM1YETtwSGCjxa1stI-31" value="SNR&#xa;FiLM" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;fillColor=#C4D8EA;strokeColor=#B79D7C;fontColor=#202B35;" parent="whole-figure" vertex="1">
           <mxGeometry x="580" y="43" width="36" height="60" as="geometry" />
         </mxCell>
         <mxCell id="query-tx-base" value="Learnable&#xa;Query Attention" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;dashPattern=6 4;dashed=0;fillColor=#D6E7E1;strokeColor=#7C9D91;fontColor=#202B35;" parent="whole-figure" vertex="1">
