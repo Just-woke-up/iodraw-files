@@ -19,10 +19,10 @@
         <mxCell id="branch-bg-rx-enh" value="" style="html=0;rounded=1;absoluteArcSize=1;arcSize=8;strokeColor=none;fillColor=#DBEEF3;connectable=0;pointerEvents=0;shadow=0;glass=0;" parent="whole-figure" vertex="1">
           <mxGeometry x="570" y="426" width="410" height="64" as="geometry" />
         </mxCell>
-        <mxCell id="GtEM1YETtwSGCjxa1stI-25" value="" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;dashed=1;dashPattern=6 4;" parent="whole-figure" vertex="1">
+        <mxCell id="GtEM1YETtwSGCjxa1stI-25" value="" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;dashed=1;dashPattern=6 4;fillColor=#b0e3e6;strokeColor=#0e8088;" parent="whole-figure" vertex="1">
           <mxGeometry x="240" y="33" width="300" height="170" as="geometry" />
         </mxCell>
-        <mxCell id="encoder-embed" value="Patch Embedding" style="html=0;whiteSpace=wrap;strokeColor=#ae4132;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#fad9d5;" parent="GtEM1YETtwSGCjxa1stI-25" vertex="1">
+        <mxCell id="encoder-embed" value="Patch Embedding" style="html=0;whiteSpace=wrap;strokeColor=#10739e;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#b1ddf0;" parent="GtEM1YETtwSGCjxa1stI-25" vertex="1">
           <mxGeometry x="16" y="31" width="42" height="108" as="geometry" />
         </mxCell>
         <mxCell id="encoder-norm" value="LN" style="html=0;whiteSpace=wrap;strokeColor=#b46504;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#fad7ac;" parent="GtEM1YETtwSGCjxa1stI-25" vertex="1">
