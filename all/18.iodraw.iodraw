@@ -478,7 +478,7 @@
         <mxCell id="GtEM1YETtwSGCjxa1stI-59-query" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=0;html=0;strokeColor=#000000;strokeWidth=1.1;startArrow=none;endArrow=block;endFill=1;endSize=6;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="whole-figure" source="GtEM1YETtwSGCjxa1stI-59" target="query-rx-image" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="GtEM1YETtwSGCjxa1stI-60" value="SNR&#xa;FiLM" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;fillColor=#F2B8A8;strokeColor=#B79D7C;fontColor=#202B35;" parent="whole-figure" vertex="1">
+        <mxCell id="GtEM1YETtwSGCjxa1stI-60" value="SNR&#xa;FiLM" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;fillColor=#F3C9B6;strokeColor=#B79D7C;fontColor=#202B35;" parent="whole-figure" vertex="1">
           <mxGeometry x="714" y="428" width="36" height="60" as="geometry" />
         </mxCell>
         <mxCell id="query-rx-residual" value="Learnable&#xa;Query Attention" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;dashPattern=6 4;dashed=0;fillColor=#D9D2E9;strokeColor=#7C9D91;fontColor=#202B35;" parent="whole-figure" vertex="1">
@@ -653,6 +653,9 @@
         </mxCell>
         <mxCell id="jscc-decoder-title" value="JSCC Decoder" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=19;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=0;absoluteArcSize=1;arcSize=8;fontStyle=1;strokeColor=none;fillColor=none;fontColor=#202B35;" parent="whole-figure" vertex="1">
           <mxGeometry x="735" y="295" width="160" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="5dVFTPrMsAE357ueDzx4-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="whole-figure" source="jscc12-44-output-0" target="jscc-decoder-title">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="5dVFTPrMsAE357ueDzx4-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="jscc12-44-input-0">
           <mxGeometry relative="1" as="geometry">
