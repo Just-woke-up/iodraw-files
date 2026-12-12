@@ -28,7 +28,7 @@
         <mxCell id="encoder-norm" value="LN" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#E9EDF1;strokeColor=#7E8B97;fontColor=#202B35;" parent="GtEM1YETtwSGCjxa1stI-25" vertex="1">
           <mxGeometry x="256" y="31" width="28" height="108" as="geometry" />
         </mxCell>
-        <mxCell id="encoder-s1" value="" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;strokeColor=none;fillColor=none;group;connectable=1;" parent="GtEM1YETtwSGCjxa1stI-25" vertex="1">
+        <mxCell id="encoder-s1" value="" style="html=0;whiteSpace=wrap;strokeColor=#9673a6;fillColor=#e1d5e7;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;strokeColor=none;fillColor=none;group;connectable=1;" parent="GtEM1YETtwSGCjxa1stI-25" vertex="1">
           <mxGeometry x="78" y="34" width="30" height="102" as="geometry" />
         </mxCell>
         <mxCell id="encoder-s1-block" value="Swin Block" style="html=0;strokeWidth=1.1;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;whiteSpace=nowrap;fontSize=14;fillColor=#E6E0EF;strokeColor=#9483A6;fontColor=#202B35;" parent="encoder-s1" vertex="1">
