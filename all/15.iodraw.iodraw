@@ -19,7 +19,7 @@
         <mxCell id="branch-bg-rx-enh" value="" style="html=0;rounded=1;absoluteArcSize=1;arcSize=8;strokeColor=none;fillColor=#DBEEF3;connectable=0;pointerEvents=0;shadow=0;glass=0;" parent="whole-figure" vertex="1">
           <mxGeometry x="570" y="426" width="410" height="64" as="geometry" />
         </mxCell>
-        <mxCell id="GtEM1YETtwSGCjxa1stI-25" value="" style="html=0;whiteSpace=wrap;strokeColor=#56517e;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;dashed=1;dashPattern=6 4;fillColor=#d0cee2;" parent="whole-figure" vertex="1">
+        <mxCell id="GtEM1YETtwSGCjxa1stI-25" value="" style="html=0;whiteSpace=wrap;strokeColor=#0e8088;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;dashed=1;dashPattern=6 4;fillColor=#b0e3e6;" parent="whole-figure" vertex="1">
           <mxGeometry x="240" y="33" width="300" height="170" as="geometry" />
         </mxCell>
         <mxCell id="encoder-embed" value="Patch Embedding" style="html=0;whiteSpace=wrap;strokeColor=#b46504;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#fad7ac;" parent="GtEM1YETtwSGCjxa1stI-25" vertex="1">
@@ -37,7 +37,7 @@
         <mxCell id="encoder-repeat-stage" value="" style="html=0;whiteSpace=wrap;strokeColor=#000000;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;fillColor=none;" parent="GtEM1YETtwSGCjxa1stI-25" vertex="1">
           <mxGeometry x="130" y="12" width="104" height="146" as="geometry" />
         </mxCell>
-        <mxCell id="encoder-merge3" value="Patch Merging" style="html=0;whiteSpace=wrap;strokeColor=#10739e;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#b1ddf0;" parent="encoder-repeat-stage" vertex="1">
+        <mxCell id="encoder-merge3" value="Patch Merging" style="html=0;whiteSpace=wrap;strokeColor=#0e8088;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#b0e3e6;" parent="encoder-repeat-stage" vertex="1">
           <mxGeometry x="12" y="22" width="30" height="102" as="geometry" />
         </mxCell>
         <mxCell id="encoder-s4-block" value="Swin Block" style="html=0;strokeColor=#d6b656;strokeWidth=1.1;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;whiteSpace=nowrap;fontSize=14;fillColor=#fff2cc;" parent="encoder-repeat-stage" vertex="1">
