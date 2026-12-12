@@ -13,7 +13,7 @@
         <mxCell id="branch-bg-tx-enh" value="" style="html=0;rounded=1;absoluteArcSize=1;arcSize=8;connectable=0;pointerEvents=0;shadow=0;glass=0;fillColor=#DBEEF3;strokeColor=none;fontColor=#202B35;" parent="whole-figure" vertex="1">
           <mxGeometry x="570" y="131" width="410" height="64" as="geometry" />
         </mxCell>
-        <mxCell id="branch-bg-rx-base" value="" style="html=0;rounded=1;absoluteArcSize=1;arcSize=8;connectable=0;pointerEvents=0;shadow=0;glass=0;fillColor=#e8eef7;strokeColor=none;fontColor=#202B35;fillStyle=solid;" parent="whole-figure" vertex="1">
+        <mxCell id="branch-bg-rx-base" value="" style="html=0;rounded=1;absoluteArcSize=1;arcSize=8;connectable=0;pointerEvents=0;shadow=0;glass=0;fillColor=#e8eef7;strokeColor=none;fontColor=#EEEAF6;fillStyle=solid;" parent="whole-figure" vertex="1">
           <mxGeometry x="570" y="329" width="410" height="85" as="geometry" />
         </mxCell>
         <mxCell id="branch-bg-rx-enh" value="" style="html=0;rounded=1;absoluteArcSize=1;arcSize=8;connectable=0;pointerEvents=0;shadow=0;glass=0;fillColor=#F3EEE8;strokeColor=none;fontColor=#202B35;" parent="whole-figure" vertex="1">
