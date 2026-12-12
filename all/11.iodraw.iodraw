@@ -728,8 +728,8 @@
         </mxCell>
         <mxCell id="3VfLwzVEGNiJ0vNLcC5e-1" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="-26" y="441" as="sourcePoint" />
-            <mxPoint x="24" y="391" as="targetPoint" />
+            <mxPoint x="-226" y="642" as="sourcePoint" />
+            <mxPoint x="-176" y="592" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
