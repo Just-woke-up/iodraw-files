@@ -657,11 +657,6 @@
         <mxCell id="5dVFTPrMsAE357ueDzx4-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="whole-figure" source="jscc12-44-output-0" target="jscc-decoder-title">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="5dVFTPrMsAE357ueDzx4-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="jscc12-44-input-0">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="95" y="315" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
