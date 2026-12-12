@@ -1,10 +1,10 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0" version="24.7.17">
   <diagram name="15" id="mw0xa2roUUYP6j7jZBuP">
-    <mxGraphModel dx="2023" dy="593" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
+    <mxGraphModel dx="2081" dy="593" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="whole-figure" value="" style="group;html=0;connectable=0;recursiveResize=1;" parent="1" vertex="1">
+        <mxCell id="whole-figure" value="" style="group;html=0;connectable=0;recursiveResize=1;fillColor=#b0e3e6;strokeColor=#0e8088;" parent="1" vertex="1">
           <mxGeometry x="-703" y="27" width="1345" height="524" as="geometry" />
         </mxCell>
         <mxCell id="branch-bg-tx-base" value="" style="html=0;rounded=1;absoluteArcSize=1;arcSize=8;strokeColor=none;fillColor=#EBF1DF;connectable=0;pointerEvents=0;shadow=0;glass=0;" parent="whole-figure" vertex="1">
