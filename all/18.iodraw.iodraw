@@ -16,7 +16,7 @@
         <mxCell id="branch-bg-rx-base" value="" style="html=0;rounded=1;absoluteArcSize=1;arcSize=8;connectable=0;pointerEvents=0;shadow=0;glass=0;fillColor=#EBF0F5;strokeColor=none;fontColor=#202B35;fillStyle=solid;" parent="whole-figure" vertex="1">
           <mxGeometry x="570" y="329" width="410" height="85" as="geometry" />
         </mxCell>
-        <mxCell id="branch-bg-rx-enh" value="" style="html=0;rounded=1;absoluteArcSize=1;arcSize=8;connectable=0;pointerEvents=0;shadow=0;glass=0;fillColor=#F3EEE8;strokeColor=none;fontColor=#202B35;" parent="whole-figure" vertex="1">
+        <mxCell id="branch-bg-rx-enh" value="" style="html=0;rounded=1;absoluteArcSize=1;arcSize=8;connectable=0;pointerEvents=0;shadow=0;glass=0;fillColor=#ECF2EF;strokeColor=none;fontColor=#202B35;" parent="whole-figure" vertex="1">
           <mxGeometry x="570" y="413" width="410" height="90" as="geometry" />
         </mxCell>
         <mxCell id="GtEM1YETtwSGCjxa1stI-25" value="" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;dashed=1;dashPattern=6 4;fillColor=#FFFFFF;strokeColor=#8B97A1;fontColor=#202B35;" parent="whole-figure" vertex="1">
