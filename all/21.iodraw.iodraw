@@ -10,9 +10,6 @@
         <mxCell id="branch-bg-tx-base" value="" style="html=0;absoluteArcSize=1;arcSize=8;connectable=0;pointerEvents=0;shadow=0;glass=0;fillColor=#E8EEF7;strokeColor=none;fontColor=#202B35;rounded=0;" parent="whole-figure" vertex="1">
           <mxGeometry x="570" y="18" width="424" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="branch-bg-tx-enh" value="" style="html=0;absoluteArcSize=1;arcSize=8;connectable=0;pointerEvents=0;shadow=0;glass=0;fillColor=#F3EEE8;strokeColor=none;fontColor=#202B35;rounded=0;" parent="whole-figure" vertex="1">
-          <mxGeometry x="570" y="118" width="424" height="107" as="geometry" />
-        </mxCell>
         <mxCell id="branch-bg-rx-base" value="" style="html=0;absoluteArcSize=1;arcSize=8;connectable=0;pointerEvents=0;shadow=0;glass=0;strokeColor=none;fontColor=#202B35;fillStyle=solid;fillColor=#E8EEF7;rounded=0;" parent="whole-figure" vertex="1">
           <mxGeometry x="570" y="316" width="410" height="98" as="geometry" />
         </mxCell>
