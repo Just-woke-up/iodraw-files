@@ -400,7 +400,7 @@
         <mxCell id="jscc12-44-line-3-2" value="" style="edgeStyle=none;noEdgeStyle=1;rounded=0;curved=0;html=0;strokeColor=#000000;strokeWidth=0.8;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="GtEM1YETtwSGCjxa1stI-44" source="jscc12-44-input-3" target="jscc12-44-output-2" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="GtEM1YETtwSGCjxa1stI-50" value="" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;fontColor=#202B35;fillColor=#FFFFFF;strokeColor=#8F9BA6;" parent="whole-figure" vertex="1">
+        <mxCell id="GtEM1YETtwSGCjxa1stI-50" value="" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;fontColor=#333333;fillColor=#f5f5f5;strokeColor=#666666;" parent="whole-figure" vertex="1">
           <mxGeometry x="785" y="418" width="60" height="80" as="geometry" />
         </mxCell>
         <mxCell id="jscc12-50-input-0" value="" style="html=0;rounded=0;strokeWidth=0.9;shadow=0;glass=0;fillColor=#D2DCDF;strokeColor=#8C9FA6;" parent="GtEM1YETtwSGCjxa1stI-50" vertex="1">
