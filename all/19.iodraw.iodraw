@@ -573,7 +573,7 @@
         <mxCell id="GtEM1YETtwSGCjxa1stI-67" value="" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;dashed=1;dashPattern=6 4;fillColor=#FFFFFF;fontColor=#202B35;strokeColor=#8F9BA6;" parent="whole-figure" vertex="1">
           <mxGeometry x="240" y="328" width="300" height="170" as="geometry" />
         </mxCell>
-        <mxCell id="decoder-hint" value="Adapted&#xa;HINT Block ×2" style="html=0;strokeWidth=1.1;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;whiteSpace=nowrap;fontSize=14;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="GtEM1YETtwSGCjxa1stI-67" vertex="1">
+        <mxCell id="decoder-hint" value="Adapted&#xa;HINT Block ×2" style="html=0;strokeWidth=1.1;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;whiteSpace=nowrap;fontSize=14;fillColor=#cdeb8b;strokeColor=#36393d;" parent="GtEM1YETtwSGCjxa1stI-67" vertex="1">
           <mxGeometry x="166" y="34" width="42" height="102" as="geometry" />
         </mxCell>
         <mxCell id="decoder-s1" value="" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;strokeColor=none;fillColor=none;group;connectable=1;" parent="GtEM1YETtwSGCjxa1stI-67" vertex="1">
