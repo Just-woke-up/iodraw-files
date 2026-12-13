@@ -561,9 +561,6 @@
         <mxCell id="full-view-label" value="Full view" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=0;absoluteArcSize=1;arcSize=8;strokeColor=none;fillColor=none;fontColor=#202B35;" parent="whole-figure" vertex="1">
           <mxGeometry x="910" y="247" width="300" height="23" as="geometry" />
         </mxCell>
-        <mxCell id="base-view-label" value="Base view" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=14;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=0;absoluteArcSize=1;arcSize=8;fontColor=#202B35;fillColor=none;strokeColor=none;" parent="whole-figure" vertex="1">
-          <mxGeometry x="817" y="399" width="150" height="21" as="geometry" />
-        </mxCell>
         <mxCell id="GtEM1YETtwSGCjxa1stI-67" value="" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;dashed=1;dashPattern=6 4;fillColor=#FFFFFF;fontColor=#202B35;strokeColor=#8F9BA6;" parent="whole-figure" vertex="1">
           <mxGeometry x="240" y="328" width="300" height="170" as="geometry" />
         </mxCell>
