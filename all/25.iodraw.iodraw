@@ -162,7 +162,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="GtEM1YETtwSGCjxa1stI-31-snr" value="γ" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=0;absoluteArcSize=1;arcSize=8;fontSize=15;fontColor=#202B35;fillColor=none;strokeColor=none;" parent="whole-figure" vertex="1">
-          <mxGeometry x="573" y="228" width="50" height="18" as="geometry" />
+          <mxGeometry x="573" y="224" width="50" height="18" as="geometry" />
         </mxCell>
         <mxCell id="GtEM1YETtwSGCjxa1stI-31-query" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=0;html=0;strokeColor=#000000;startArrow=none;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=0.8;endSize=4;" parent="whole-figure" source="GtEM1YETtwSGCjxa1stI-31" target="query-tx-base" edge="1">
           <mxGeometry relative="1" as="geometry" />
