@@ -309,7 +309,7 @@
         <mxCell id="GtEM1YETtwSGCjxa1stI-41" value="Concatenate" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=18;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#E4C6CF;fontColor=#202B35;strokeColor=#B08E9A;" parent="whole-figure" vertex="1">
           <mxGeometry x="1030" y="33" width="28" height="170" as="geometry" />
         </mxCell>
-        <mxCell id="GtEM1YETtwSGCjxa1stI-40" value="Power Normal" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=18;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#E9EDF1;fontColor=#202B35;strokeColor=#96A1AA;" parent="whole-figure" vertex="1">
+        <mxCell id="GtEM1YETtwSGCjxa1stI-40" value="Power Normal" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=18;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#fbe5d5;fontColor=#202B35;strokeColor=#96A1AA;" parent="whole-figure" vertex="1">
           <mxGeometry x="1110" y="33" width="28" height="170" as="geometry" />
         </mxCell>
         <mxCell id="GtEM1YETtwSGCjxa1stI-42" value="AWGN Channel" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=17;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;fillColor=#E9EDF1;fontColor=#202B35;strokeColor=#96A1AA;" parent="whole-figure" vertex="1">
