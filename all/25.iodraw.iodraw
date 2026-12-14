@@ -19,13 +19,13 @@
         <mxCell id="branch-label-tx-enh" value="Enhancement" style="text;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=none;fontColor=#202B35;fontFamily=Times New Roman;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=0;connectable=0;shadow=0;" parent="branch-bg-tx-enh" vertex="1">
           <mxGeometry x="330" y="80" width="90" height="18" as="geometry" />
         </mxCell>
-        <mxCell id="branch-bg-rx-base" value="" style="html=0;absoluteArcSize=1;arcSize=8;connectable=0;pointerEvents=0;shadow=0;glass=0;strokeColor=none;fontColor=#202B35;fillStyle=solid;fillColor=#E8EEF7;rounded=0;" parent="whole-figure" vertex="1">
+        <mxCell id="branch-bg-rx-base" value="" style="html=0;absoluteArcSize=1;arcSize=8;connectable=0;pointerEvents=0;shadow=1;glass=0;strokeColor=none;fontColor=#202B35;fillStyle=solid;fillColor=#E8EEF7;rounded=0;" parent="whole-figure" vertex="1">
           <mxGeometry x="570" y="313" width="424" height="100" as="geometry" />
         </mxCell>
         <mxCell id="branch-label-rx-base" value="Base" style="text;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=none;fontColor=#202B35;fontFamily=Times New Roman;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=0;connectable=0;shadow=0;" parent="branch-bg-rx-base" vertex="1">
           <mxGeometry x="384" y="2" width="36" height="18" as="geometry" />
         </mxCell>
-        <mxCell id="branch-bg-rx-enh" value="" style="html=0;absoluteArcSize=1;arcSize=8;connectable=0;pointerEvents=0;shadow=0;glass=0;strokeColor=none;fontColor=#202B35;fillColor=#F3EEE8;rounded=0;" parent="whole-figure" vertex="1">
+        <mxCell id="branch-bg-rx-enh" value="" style="html=0;absoluteArcSize=1;arcSize=8;connectable=0;pointerEvents=0;shadow=1;glass=0;strokeColor=none;fontColor=#202B35;fillColor=#F3EEE8;rounded=0;" parent="whole-figure" vertex="1">
           <mxGeometry x="570" y="413" width="424" height="100" as="geometry" />
         </mxCell>
         <mxCell id="branch-label-rx-enh" value="Enhancement" style="text;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=none;fontColor=#202B35;fontFamily=Times New Roman;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=0;connectable=0;shadow=0;" parent="branch-bg-rx-enh" vertex="1">
@@ -306,10 +306,10 @@
         <mxCell id="GtEM1YETtwSGCjxa1stI-29-symbols" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=0;html=0;strokeColor=#000000;startArrow=none;endArrow=block;endFill=1;exitX=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitY=0.5;strokeWidth=0.8;endSize=4;" parent="whole-figure" source="GtEM1YETtwSGCjxa1stI-29" target="tx-enh-symbols" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="GtEM1YETtwSGCjxa1stI-41" value="Concatenate" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=18;align=center;verticalAlign=middle;spacing=1;shadow=1;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#ffcccc;strokeColor=#36393d;" parent="whole-figure" vertex="1">
+        <mxCell id="GtEM1YETtwSGCjxa1stI-41" value="Concatenate" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=18;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#ffcccc;strokeColor=#36393d;" parent="whole-figure" vertex="1">
           <mxGeometry x="1030" y="33" width="28" height="170" as="geometry" />
         </mxCell>
-        <mxCell id="GtEM1YETtwSGCjxa1stI-40" value="Power Normal" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=18;align=center;verticalAlign=middle;spacing=1;shadow=1;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="whole-figure" vertex="1">
+        <mxCell id="GtEM1YETtwSGCjxa1stI-40" value="Power Normal" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=18;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="whole-figure" vertex="1">
           <mxGeometry x="1110" y="33" width="28" height="170" as="geometry" />
         </mxCell>
         <mxCell id="GtEM1YETtwSGCjxa1stI-42" value="AWGN Channel" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=17;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="whole-figure" vertex="1">
@@ -499,7 +499,7 @@
         <mxCell id="residual-interface-to-condition" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=0;html=0;strokeColor=#000000;startArrow=none;endArrow=block;endFill=1;exitX=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitY=0.5;strokeWidth=0.8;endSize=4;" parent="whole-figure" source="GtEM1YETtwSGCjxa1stI-50" target="GtEM1YETtwSGCjxa1stI-60" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="2RjVOD72rQ-oY2usL4B2-38" value="Separate" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=18;align=center;verticalAlign=middle;spacing=1;shadow=1;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#ffcccc;strokeColor=#36393d;" parent="whole-figure" vertex="1">
+        <mxCell id="2RjVOD72rQ-oY2usL4B2-38" value="Separate" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=18;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;horizontal=0;fillColor=#ffcccc;strokeColor=#36393d;" parent="whole-figure" vertex="1">
           <mxGeometry x="1030" y="328" width="28" height="170" as="geometry" />
         </mxCell>
         <mxCell id="2RjVOD72rQ-oY2usL4B2-15" value="" style="html=0;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;fontColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=16;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;strokeColor=none;fillColor=none;group;connectable=1;" parent="whole-figure" vertex="1">
