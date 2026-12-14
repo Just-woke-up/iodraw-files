@@ -619,7 +619,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="GtEM1YETtwSGCjxa1stI-71" value="Base&#xa;Head" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;fontSize=15;fillColor=#E6ECF2;strokeColor=#7E91A2;fontColor=#202B35;" parent="whole-figure" vertex="1">
-          <mxGeometry x="120" y="343" width="90" height="50" as="geometry" />
+          <mxGeometry x="144" y="343" width="66" height="50" as="geometry" />
         </mxCell>
         <mxCell id="GtEM1YETtwSGCjxa1stI-72" value="Enhancement&#xa;Head" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;fontSize=15;fillColor=#E6ECF2;strokeColor=#7E91A2;fontColor=#202B35;" parent="whole-figure" vertex="1">
           <mxGeometry x="120" y="433" width="90" height="50" as="geometry" />
