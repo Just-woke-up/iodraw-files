@@ -74,7 +74,7 @@
           <mxGeometry x="225" width="330" height="24" as="geometry" />
         </mxCell>
         <mxCell id="input-image" value="Input image&#xa;256×256×3" style="html=0;whiteSpace=wrap;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=17;align=center;verticalAlign=middle;spacing=1;shadow=0;glass=0;rounded=1;absoluteArcSize=1;arcSize=8;fillColor=#FFFFFF;fontColor=#202B35;strokeColor=#8F9BA6;" parent="whole-figure" vertex="1">
-          <mxGeometry x="50" y="89" width="150" height="58" as="geometry" />
+          <mxGeometry x="46" y="89" width="154" height="58" as="geometry" />
         </mxCell>
         <mxCell id="image-to-encoder" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jettySize=0;html=0;strokeColor=#000000;startArrow=none;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=0.8;endSize=4;" parent="whole-figure" source="input-image" target="GtEM1YETtwSGCjxa1stI-25" edge="1">
           <mxGeometry relative="1" as="geometry">
